@@ -1,0 +1,6 @@
+# config.yaml
+dataset: "mnist"        # synthetic | mnist | ecg
+epochs: 15
+batch_size: 128
+hidden_size: 256
+num_steps: 25           # SNN time steps

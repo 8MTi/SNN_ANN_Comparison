@@ -1,0 +1,5 @@
+ANN Acc: 71.12%
+SNN Acc: 97.80%
+ANN Energy: 266.496 nJ
+SNN Energy: 10.796 nJ
+Energy Saving: 95.9%
